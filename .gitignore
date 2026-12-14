@@ -98,3 +98,13 @@ ENV/
 
 # mypy
 .mypy_cache/
+
+# Added in level-0 cleanup
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+.pytest_cache/
+.ruff_cache/
